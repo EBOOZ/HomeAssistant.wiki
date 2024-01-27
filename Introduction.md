@@ -1,0 +1,5 @@
+Home Assistant is an open-source home automation platform that allows you to monitor and control various aspects of your home, such as lighting, climate, entertainment systems, and appliances. It is a flexible and customizable platform that can be integrated with thousands of devices and brands, often without dependency on the cloud.
+
+It's the leading platform that offers a wide range of features and integrations. It is known for its flexibility, ease of use, and ability to work with a variety of devices and brands. Home Assistant is also highly customizable, allowing users to create their own automations and scripts to suit their specific needs.
+
+I'm using Home Assistant for several years now and I'm sharing my setup and configuration for inspiration purposes for others. And I'm also using this repository as a to-do list for the few things I (still) need to fix or add to the setup
